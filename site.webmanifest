@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Александр Лихолетов — поэт и прозаик",
+  "short_name": "А. Лихолетов",
+  "description": "Книги, стихи, публикации и творческое наследие Александра Лихолетова.",
+  "lang": "ru-RU",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e8",
+  "theme_color": "#f6f1e8",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

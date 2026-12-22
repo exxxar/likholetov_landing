@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /config.php
+Disallow: /send.php
+Disallow: /csrf.php
+Disallow: /logs/
+
+Sitemap: https://YOUR-DOMAIN.RU/sitemap.xml
